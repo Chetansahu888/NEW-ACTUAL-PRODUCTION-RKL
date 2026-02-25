@@ -7,7 +7,7 @@ export async function GET(request: Request) {
 
     const APPS_SCRIPT_URL =
       process.env.NEXT_PUBLIC_APPS_SCRIPT_URL ||
-      "https://script.google.com/macros/s/AKfycbzquSfYbb-liFy7HkklL3t_xrSfZJxOTs_9iLglo4S2RJBXPSoMtkM3yJtA3hBfA9SH5w/exec"
+      "https://script.google.com/a/macros/pasmin.com/s/AKfycbxwW1tDUg3X7fEe_WsJTdigxmY1GreVLWEFZg-t2JYiigaDR970la0Xl5EoN3UcQoPsoQ/exec"
 
     if (!APPS_SCRIPT_URL) {
       return NextResponse.json({ success: false, error: "Apps Script URL not configured" }, { status: 400 })
